@@ -1,0 +1,71 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.header{
+    display: flex;
+    background-color: aqua;
+    height: 10vh;
+    place-content: center;
+    align-items: center;
+
+}
+.main{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+.sidebar{
+    display: flex;
+    flex: 1 1 200px;
+    background-color: aqua;
+    height: 77vh;
+    place-content: center;
+    align-items: center;
+
+}
+.rightbox{
+    display: flex;
+    flex: 1 1 600px;
+    flex-direction: column;
+    place-content: center;
+    gap: 5px;
+}
+.box1{
+    display: flex;
+    flex: 1 1 0px;
+    height: 30vh;
+    background-color: aqua;
+    place-content: center;
+    align-items: center;
+
+
+}
+.second{
+    display: flex;
+    flex-wrap: wrap;
+    place-content: center;
+    gap: 5px;
+    
+}
+.box2, .box3{
+    display: flex;
+    flex: 1 1 0px;
+    height: 30vh;
+    place-content: center;
+    align-items: center;
+    background-color: aqua;
+}
+.footer{
+    display: flex;
+    background-color: aqua;
+    height: 10vh;
+    place-content: center;
+    align-items: center;
+}
+
+
+
+
